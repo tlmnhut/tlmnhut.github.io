@@ -1,0 +1,67 @@
+{%- comment -%}
+  Original artwork, drawn for this site. It borrows Kandinsky's vocabulary
+  (circles, triangles, grids, taut lines), not any particular painting: nothing
+  here is traced, sampled or reproduced from a work of his.
+
+  The motifs come from the research: contour rings for topography, counted dots
+  for numerosity, joined nodes for neural networks. Colours are the palette
+  variables in _settings.scss, so the picture changes with the theme.
+{%- endcomment -%}
+<div class="composition" aria-hidden="true">
+  <svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <!-- Topography: off-centre contour rings -->
+    <circle class="f-red" cx="300" cy="150" r="128"/>
+    <circle class="f-yellow" cx="314" cy="142" r="98"/>
+    <circle class="f-teal" cx="326" cy="150" r="70"/>
+    <circle class="f-violet" cx="318" cy="158" r="43"/>
+    <circle class="f-ground" cx="326" cy="152" r="17"/>
+    <circle class="f-pink" cx="438" cy="236" r="40" opacity=".88"/>
+    <path class="s-ink" stroke-width="3" d="M60 268 L500 22"/>
+
+    <!-- Left edge -->
+    <path class="f-blue" d="M70 0 A70 70 0 0 0 210 0 Z"/>
+    <path class="f-pink" d="M20 300 L112 118 L150 300 Z"/>
+    <path class="s-yellow" stroke-width="6" d="M0 84 q22 -30 44 0 t44 0 t44 0"/>
+
+    <!-- Numerosity: one, two, three, four -->
+    <g class="f-ink">
+      <circle cx="540" cy="70" r="11"/>
+      <circle cx="580" cy="58" r="11"/><circle cx="580" cy="86" r="11"/>
+      <circle cx="620" cy="44" r="11"/><circle cx="620" cy="72" r="11"/><circle cx="620" cy="100" r="11"/>
+    </g>
+    <g class="f-yellow">
+      <circle cx="660" cy="30" r="11"/><circle cx="660" cy="58" r="11"/>
+      <circle cx="660" cy="86" r="11"/><circle cx="660" cy="114" r="11"/>
+    </g>
+    <path class="s-teal" stroke-width="8" d="M500 262 A105 105 0 0 1 690 210"/>
+    <path class="s-red" stroke-width="5" d="M524 276 A82 82 0 0 1 676 226"/>
+
+    <!-- Centre: triangle against circle -->
+    <path class="f-yellow" d="M700 284 L846 14 L948 284 Z"/>
+    <circle class="f-blue" cx="916" cy="122" r="84" opacity=".9"/>
+    <circle class="f-red" cx="940" cy="104" r="38"/>
+    <path class="f-violet" d="M770 284 L842 152 L892 284 Z"/>
+    <path class="s-ink" stroke-width="4" d="M676 246 L1068 40"/>
+    <path class="s-ink" stroke-width="2" d="M690 264 L1080 74"/>
+    <path class="s-pink" stroke-width="7" d="M966 262 q18 -26 36 0 t36 0 t36 0"/>
+
+    <!-- A tilted grid -->
+    <g transform="rotate(-12 1170 150)">
+      <path class="f-red" d="M1090 70h52v52h-52z M1194 122h52v52h-52z"/>
+      <path class="f-yellow" d="M1142 70h52v52h-52z M1090 174h52v52h-52z"/>
+      <path class="f-teal" d="M1194 70h52v52h-52z M1142 122h52v52h-52z"/>
+      <path class="f-violet" d="M1090 122h52v52h-52z M1194 174h52v52h-52z"/>
+      <path class="f-pink" d="M1142 174h52v52h-52z"/>
+      <circle class="f-ground" cx="1168" cy="148" r="14"/>
+    </g>
+
+    <!-- Network: two, three, two -->
+    <path class="s-ink" stroke-width="2" d="M1330 100 L1420 60 M1330 100 L1420 150 M1330 100 L1420 240 M1330 200 L1420 60 M1330 200 L1420 150 M1330 200 L1420 240 M1420 60 L1510 100 M1420 60 L1510 200 M1420 150 L1510 100 M1420 150 L1510 200 M1420 240 L1510 100 M1420 240 L1510 200"/>
+    <circle class="f-pink" cx="1330" cy="100" r="17"/><circle class="f-teal" cx="1330" cy="200" r="17"/>
+    <circle class="f-yellow" cx="1420" cy="60" r="21"/><circle class="f-red" cx="1420" cy="150" r="28"/>
+    <circle class="f-blue" cx="1420" cy="240" r="21"/>
+    <circle class="f-violet" cx="1510" cy="100" r="17"/><circle class="f-yellow" cx="1510" cy="200" r="17"/>
+    <path class="f-teal" d="M1600 0 V92 A92 92 0 0 1 1508 0 Z"/>
+    <path class="f-red" d="M1600 300 H1530 L1600 226 Z"/>
+  </svg>
+</div>

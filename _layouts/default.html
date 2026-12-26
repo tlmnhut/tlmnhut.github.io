@@ -3,6 +3,7 @@
 {% include head.html %}
 <body>
   {% include header.html %}
+  {% if page.layout == "home" %}{% include composition-research.html %}{% endif %}
 
   <main class="wrap content-grid" id="content">
     {{ content }}

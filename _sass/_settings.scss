@@ -66,46 +66,60 @@ $narrow:      520px;
 }
 
 // --- Palette ---------------------------------------------------------------
-// Rubrication: body in ink, structural marks in red. Section headings, news
-// dates, the active nav item and link underlines carry the accent; everything
-// else stays ink, so the colour marks structure instead of decorating.
+// Deep teal (dark theme) and mint (light theme): one calm green family, dark
+// and pale, so the same vivid shapes sit on either.
 //
-// Grounds are warm rather than neutral. Light is laid paper, a touch warmer
-// than tufte-css's #fffff8; dark is a warm near-black, not grey, so ET Book's
-// warm greys sit on it without going cold.
+// --c-* are the artwork colours (composition, shapes, bars), chosen to be vivid.
+// --t-* are for coloured text: every one clears 4.5:1 on its own --bg.
 
 // Monochrome fractal noise, tiled. Carries the whole ground: at 4-6% it is not
 // a visible texture so much as the difference between "a colour" and "a sheet".
 $grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
 
 @mixin palette-light {
-  --bg:            #fdf9ea;   // laid paper
-  --bg-tint:       #f4eddd;   // code, toggle hover
-  --text:          #26221c;   // warm ink, softer than pure black
-  --muted:         #746b5c;
-  --rule:          #ded4c0;
-  --rule-strong:   #ab9c7a;
-  --accent:        #9c2b21;   // madder red
-  --accent-soft:   #b57b70;   // link underlines at rest, 3.3:1 on paper
-  --selection:     #f0d9c6;
-  --grain:         0.11;     // paper fibre; see body::after in _tufte.scss
-  --grain-filter:  none;      // dark specks on a light ground
-  --plate:         rgba(38, 28, 16, 0.13);   // the shadow a print casts
+  --bg:            #c4efdc;   // mint
+  --bg-tint:       #aee5cd;   // code, toggle hover
+  --text:          #3a1140;   // plum ink
+  --muted:         #6d3a6b;
+  --rule:          #86cdb0;
+  --rule-strong:   #3a1140;
+  --accent:        #b0123f;
+  --accent-soft:   #c23a5c;   // link underlines at rest
+  --selection:     #ffd873;
+  --c-red:         #ee3f35;
+  --c-yellow:      #ffc21f;
+  --c-blue:        #2f62e0;
+  --c-teal:        #008a80;
+  --c-violet:      #7d35bd;
+  --c-pink:        #f2609f;
+  --t-1:           #b0123f;
+  --t-2:           #0a5a68;
+  --t-3:           #75209f;
+  --grain:         0.06;      // a little tooth; see body::after in _tufte.scss
+  --grain-filter:  none;
 }
 
 @mixin palette-dark {
-  --bg:            #17140f;   // warm near-black
-  --bg-tint:       #231e17;
-  --text:          #eae3d5;
-  --muted:         #a3988a;
-  --rule:          #3a332a;
-  --rule-strong:   #736552;
-  --accent:        #e59070;   // terracotta: the rubric, warmed for a dark ground
-  --accent-soft:   #8f5f4a;
-  --selection:     #4a3a2c;
-  --grain:         0.07;
+  --bg:            #0e454c;   // deep teal
+  --bg-tint:       #17585f;
+  --text:          #f0fbf8;
+  --muted:         #aadbd5;
+  --rule:          #2b6f75;
+  --rule-strong:   #62aeb0;
+  --accent:        #ffd152;
+  --accent-soft:   #ff9a7d;   // link underlines at rest
+  --selection:     #9c3565;
+  --c-red:         #ff6250;
+  --c-yellow:      #ffd152;
+  --c-blue:        #55a8ff;
+  --c-teal:        #45dcc0;
+  --c-violet:      #a874ff;
+  --c-pink:        #ff9ec4;
+  --t-1:           #ffd152;
+  --t-2:           #7defd6;
+  --t-3:           #ffb3d1;
+  --grain:         0.05;
   --grain-filter:  invert(1); // light specks on a dark ground
-  --plate:         rgba(0, 0, 0, 0.5);
 }
 
 // Dark is the default for every visitor, regardless of OS preference; the

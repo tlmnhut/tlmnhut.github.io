@@ -1,0 +1,132 @@
+{%- comment -%}
+  Original artwork, drawn for this site by Claude (Anthropic). It borrows
+  Kandinsky's vocabulary, not any particular painting: nothing here is traced,
+  sampled or reproduced from a work of his.
+
+  Left to right, the research: human-AI alignment, a pruned network, a
+  topographic cortex, action, seeing, number sense and tools. Colours are the
+  palette variables in _settings.scss. The earlier, purely geometric banner is
+  composition.html; _layouts/default.html picks which one is shown.
+{%- endcomment -%}
+<div class="composition" aria-hidden="true">
+  <svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <!-- Large quiet discs behind everything -->
+    <circle class="f-violet" cx="560" cy="40" r="150" opacity=".28"/>
+    <circle class="f-blue" cx="1010" cy="270" r="170" opacity=".25"/>
+    <circle class="f-blue" cx="1500" cy="60" r="150" opacity=".28"/>
+    <circle class="f-yellow" cx="60" cy="270" r="120" opacity=".35"/>
+    
+    <!-- Seeing: an eye, and the simple forms it looks at -->
+    <g transform="translate(1152 150) scale(.95) translate(-230 -150)">
+    <path class="f-red" d="M92 150 Q230 -30 368 150 Q230 330 92 150 Z"/>
+    <circle class="f-yellow" cx="230" cy="150" r="84"/>
+    <circle class="f-blue" cx="236" cy="148" r="62"/>
+    <circle class="f-teal" cx="240" cy="146" r="42"/>
+    <circle class="f-violet" cx="244" cy="144" r="23"/>
+    <circle class="f-yellow" cx="253" cy="134" r="7"/>
+    <path class="s-ink" stroke-width="4" d="M128 91 L109 80"/>
+    <path class="s-ink" stroke-width="4" d="M154 60 L135 37"/>
+    <path class="s-ink" stroke-width="4" d="M190 39 L182 18"/>
+    <path class="s-ink" stroke-width="4" d="M230 32 L230 2"/>
+    <path class="s-ink" stroke-width="4" d="M270 39 L278 18"/>
+    <path class="s-ink" stroke-width="4" d="M306 60 L325 37"/>
+    <path class="s-ink" stroke-width="4" d="M332 91 L351 80"/>
+    </g>
+    <path class="f-pink" d="M14 96 L62 20 L88 104 Z"/>
+    <path class="f-violet" d="M22 142 l44 -10 l10 44 l-44 10 z"/>
+    <circle class="f-teal" cx="48" cy="232" r="24"/>
+    <path class="s-ink" stroke-width="2" d="M0 284 L372 40"/>
+    
+    <!-- Processing: a network, its pruned connections left as dashes -->
+    <path class="s-ink" stroke-width="1.5" d="M420 150L505 183M420 150L505 250M420 210L505 50M505 117L590 95M505 117L590 150M505 117L590 205M505 183L590 95M505 250L590 95M505 250L590 150M505 250L590 205" stroke-dasharray="3 7" opacity=".6"/>
+    <path class="s-ink" stroke-width="3" d="M420 90L505 50M420 90L505 117M420 90L505 183M420 90L505 250M420 150L505 50M420 150L505 117M420 210L505 117M420 210L505 183M420 210L505 250M505 50L590 95M505 50L590 150M505 50L590 205M505 183L590 150M505 183L590 205"/>
+    <circle class="f-yellow" cx="420" cy="90" r="13"/>
+    <circle class="f-red" cx="420" cy="150" r="17"/>
+    <circle class="f-teal" cx="420" cy="210" r="12"/>
+    <circle class="f-pink" cx="505" cy="50" r="14"/>
+    <circle class="f-yellow" cx="505" cy="117" r="19"/>
+    <circle class="f-blue" cx="505" cy="183" r="16"/>
+    <circle class="f-red" cx="505" cy="250" r="12"/>
+    <circle class="f-teal" cx="590" cy="95" r="13"/>
+    <circle class="f-violet" cx="590" cy="150" r="18"/>
+    <circle class="f-yellow" cx="590" cy="205" r="14"/>
+    
+    <!-- Cortex: a map whose neighbouring patches share a colour -->
+    <clipPath id="cortex"><path d="M640 176 C622 128 652 74 704 62 C738 22 806 16 846 36 C902 28 950 62 958 106 C988 142 974 190 936 202 C920 226 880 232 852 220 C822 238 770 236 748 214 C700 226 652 212 640 176 Z"/></clipPath>
+    <path class="f-ink" d="M838 208 L884 206 L900 284 L868 284 Z"/>
+    <g clip-path="url(#cortex)">
+    <path class="f-red" d="M640 176 C622 128 652 74 704 62 C738 22 806 16 846 36 C902 28 950 62 958 106 C988 142 974 190 936 202 C920 226 880 232 852 220 C822 238 770 236 748 214 C700 226 652 212 640 176 Z"/>
+    <g transform="rotate(-14 805 130)">
+    <path class="f-red" d="M770 144h22.5v22.5h-22.5zM770 166h22.5v22.5h-22.5zM792 166h22.5v22.5h-22.5zM792 188h22.5v22.5h-22.5zM814 166h22.5v22.5h-22.5zM814 188h22.5v22.5h-22.5zM814 210h22.5v22.5h-22.5zM836 166h22.5v22.5h-22.5zM836 188h22.5v22.5h-22.5zM858 166h22.5v22.5h-22.5z"/>
+    <path class="f-yellow" d="M748 144h22.5v22.5h-22.5zM748 166h22.5v22.5h-22.5zM748 188h22.5v22.5h-22.5zM748 210h22.5v22.5h-22.5zM748 232h22.5v22.5h-22.5zM748 254h22.5v22.5h-22.5zM770 188h22.5v22.5h-22.5zM770 210h22.5v22.5h-22.5zM770 232h22.5v22.5h-22.5zM770 254h22.5v22.5h-22.5zM770 276h22.5v22.5h-22.5zM770 298h22.5v22.5h-22.5zM792 210h22.5v22.5h-22.5zM792 232h22.5v22.5h-22.5zM792 254h22.5v22.5h-22.5zM792 276h22.5v22.5h-22.5zM792 298h22.5v22.5h-22.5zM814 232h22.5v22.5h-22.5zM814 254h22.5v22.5h-22.5zM814 276h22.5v22.5h-22.5zM814 298h22.5v22.5h-22.5zM836 210h22.5v22.5h-22.5zM836 232h22.5v22.5h-22.5zM836 254h22.5v22.5h-22.5zM836 276h22.5v22.5h-22.5zM836 298h22.5v22.5h-22.5zM858 188h22.5v22.5h-22.5zM858 210h22.5v22.5h-22.5zM858 232h22.5v22.5h-22.5zM858 254h22.5v22.5h-22.5zM858 276h22.5v22.5h-22.5zM858 298h22.5v22.5h-22.5zM880 166h22.5v22.5h-22.5z"/>
+    <path class="f-teal" d="M594 144h22.5v22.5h-22.5zM594 166h22.5v22.5h-22.5zM594 188h22.5v22.5h-22.5zM594 210h22.5v22.5h-22.5zM594 232h22.5v22.5h-22.5zM594 254h22.5v22.5h-22.5zM594 276h22.5v22.5h-22.5zM594 298h22.5v22.5h-22.5zM704 166h22.5v22.5h-22.5zM704 188h22.5v22.5h-22.5zM704 210h22.5v22.5h-22.5zM704 232h22.5v22.5h-22.5zM704 254h22.5v22.5h-22.5zM704 276h22.5v22.5h-22.5zM704 298h22.5v22.5h-22.5zM726 144h22.5v22.5h-22.5zM726 166h22.5v22.5h-22.5zM726 188h22.5v22.5h-22.5zM726 210h22.5v22.5h-22.5zM726 232h22.5v22.5h-22.5zM726 254h22.5v22.5h-22.5zM726 276h22.5v22.5h-22.5zM726 298h22.5v22.5h-22.5zM748 276h22.5v22.5h-22.5zM748 298h22.5v22.5h-22.5zM792 -76h22.5v22.5h-22.5zM814 -76h22.5v22.5h-22.5zM880 188h22.5v22.5h-22.5zM880 210h22.5v22.5h-22.5zM880 232h22.5v22.5h-22.5zM880 254h22.5v22.5h-22.5zM880 276h22.5v22.5h-22.5zM880 298h22.5v22.5h-22.5zM902 188h22.5v22.5h-22.5zM902 210h22.5v22.5h-22.5zM902 232h22.5v22.5h-22.5zM902 254h22.5v22.5h-22.5zM902 276h22.5v22.5h-22.5zM902 298h22.5v22.5h-22.5z"/>
+    <path class="f-blue" d="M594 -76h22.5v22.5h-22.5zM594 -54h22.5v22.5h-22.5zM594 -32h22.5v22.5h-22.5zM594 -10h22.5v22.5h-22.5zM594 12h22.5v22.5h-22.5zM594 34h22.5v22.5h-22.5zM594 56h22.5v22.5h-22.5zM594 78h22.5v22.5h-22.5zM594 100h22.5v22.5h-22.5zM594 122h22.5v22.5h-22.5zM616 -76h22.5v22.5h-22.5zM616 -54h22.5v22.5h-22.5zM616 -32h22.5v22.5h-22.5zM616 -10h22.5v22.5h-22.5zM616 12h22.5v22.5h-22.5zM616 34h22.5v22.5h-22.5zM616 56h22.5v22.5h-22.5zM616 78h22.5v22.5h-22.5zM616 100h22.5v22.5h-22.5zM616 122h22.5v22.5h-22.5zM616 144h22.5v22.5h-22.5zM616 166h22.5v22.5h-22.5zM616 188h22.5v22.5h-22.5zM616 210h22.5v22.5h-22.5zM616 232h22.5v22.5h-22.5zM616 254h22.5v22.5h-22.5zM616 276h22.5v22.5h-22.5zM616 298h22.5v22.5h-22.5zM638 -76h22.5v22.5h-22.5zM638 -54h22.5v22.5h-22.5zM638 -32h22.5v22.5h-22.5zM638 -10h22.5v22.5h-22.5zM638 12h22.5v22.5h-22.5zM638 34h22.5v22.5h-22.5zM638 56h22.5v22.5h-22.5zM638 78h22.5v22.5h-22.5zM638 100h22.5v22.5h-22.5zM638 122h22.5v22.5h-22.5zM638 144h22.5v22.5h-22.5zM638 166h22.5v22.5h-22.5zM638 188h22.5v22.5h-22.5zM638 210h22.5v22.5h-22.5zM638 232h22.5v22.5h-22.5zM638 254h22.5v22.5h-22.5zM638 276h22.5v22.5h-22.5zM638 298h22.5v22.5h-22.5zM660 122h22.5v22.5h-22.5zM660 144h22.5v22.5h-22.5zM660 166h22.5v22.5h-22.5zM660 188h22.5v22.5h-22.5zM660 210h22.5v22.5h-22.5zM660 232h22.5v22.5h-22.5zM660 254h22.5v22.5h-22.5zM660 276h22.5v22.5h-22.5zM660 298h22.5v22.5h-22.5zM682 122h22.5v22.5h-22.5zM682 144h22.5v22.5h-22.5zM682 166h22.5v22.5h-22.5zM682 188h22.5v22.5h-22.5zM682 210h22.5v22.5h-22.5zM682 232h22.5v22.5h-22.5zM682 254h22.5v22.5h-22.5zM682 276h22.5v22.5h-22.5zM682 298h22.5v22.5h-22.5zM704 -76h22.5v22.5h-22.5zM704 -54h22.5v22.5h-22.5zM704 100h22.5v22.5h-22.5zM704 122h22.5v22.5h-22.5zM704 144h22.5v22.5h-22.5zM726 -76h22.5v22.5h-22.5zM726 -54h22.5v22.5h-22.5zM726 -32h22.5v22.5h-22.5zM726 -10h22.5v22.5h-22.5zM726 12h22.5v22.5h-22.5zM726 34h22.5v22.5h-22.5zM726 56h22.5v22.5h-22.5zM726 78h22.5v22.5h-22.5zM726 100h22.5v22.5h-22.5zM726 122h22.5v22.5h-22.5zM748 -76h22.5v22.5h-22.5zM748 -54h22.5v22.5h-22.5zM748 -32h22.5v22.5h-22.5zM748 -10h22.5v22.5h-22.5zM748 12h22.5v22.5h-22.5zM748 34h22.5v22.5h-22.5zM748 56h22.5v22.5h-22.5zM770 -76h22.5v22.5h-22.5zM770 -54h22.5v22.5h-22.5zM770 -32h22.5v22.5h-22.5zM770 -10h22.5v22.5h-22.5zM770 12h22.5v22.5h-22.5zM770 34h22.5v22.5h-22.5zM770 56h22.5v22.5h-22.5zM792 -54h22.5v22.5h-22.5zM792 -32h22.5v22.5h-22.5zM792 -10h22.5v22.5h-22.5zM792 12h22.5v22.5h-22.5zM792 34h22.5v22.5h-22.5zM792 56h22.5v22.5h-22.5zM814 -54h22.5v22.5h-22.5zM814 -32h22.5v22.5h-22.5zM814 -10h22.5v22.5h-22.5zM814 12h22.5v22.5h-22.5zM814 34h22.5v22.5h-22.5zM814 56h22.5v22.5h-22.5zM836 -76h22.5v22.5h-22.5zM836 -54h22.5v22.5h-22.5zM836 -32h22.5v22.5h-22.5zM836 -10h22.5v22.5h-22.5zM836 12h22.5v22.5h-22.5zM836 34h22.5v22.5h-22.5zM836 56h22.5v22.5h-22.5zM858 -76h22.5v22.5h-22.5zM858 -54h22.5v22.5h-22.5zM858 -32h22.5v22.5h-22.5zM858 -10h22.5v22.5h-22.5zM858 12h22.5v22.5h-22.5zM858 34h22.5v22.5h-22.5zM880 -76h22.5v22.5h-22.5zM880 -54h22.5v22.5h-22.5zM880 -32h22.5v22.5h-22.5zM880 -10h22.5v22.5h-22.5zM880 12h22.5v22.5h-22.5zM902 -76h22.5v22.5h-22.5zM902 -54h22.5v22.5h-22.5zM902 -32h22.5v22.5h-22.5zM902 144h22.5v22.5h-22.5zM902 166h22.5v22.5h-22.5zM924 144h22.5v22.5h-22.5zM924 166h22.5v22.5h-22.5zM924 188h22.5v22.5h-22.5zM924 210h22.5v22.5h-22.5zM924 232h22.5v22.5h-22.5zM924 254h22.5v22.5h-22.5zM924 276h22.5v22.5h-22.5zM924 298h22.5v22.5h-22.5zM946 144h22.5v22.5h-22.5zM946 166h22.5v22.5h-22.5zM946 188h22.5v22.5h-22.5zM946 210h22.5v22.5h-22.5zM946 232h22.5v22.5h-22.5zM946 254h22.5v22.5h-22.5zM946 276h22.5v22.5h-22.5zM946 298h22.5v22.5h-22.5zM968 122h22.5v22.5h-22.5zM968 144h22.5v22.5h-22.5zM968 166h22.5v22.5h-22.5zM968 188h22.5v22.5h-22.5zM968 210h22.5v22.5h-22.5zM968 232h22.5v22.5h-22.5zM968 254h22.5v22.5h-22.5zM968 276h22.5v22.5h-22.5zM968 298h22.5v22.5h-22.5zM990 -76h22.5v22.5h-22.5zM990 -54h22.5v22.5h-22.5zM990 -32h22.5v22.5h-22.5zM990 -10h22.5v22.5h-22.5zM990 12h22.5v22.5h-22.5zM990 34h22.5v22.5h-22.5zM990 56h22.5v22.5h-22.5zM990 78h22.5v22.5h-22.5zM990 100h22.5v22.5h-22.5zM990 122h22.5v22.5h-22.5zM990 144h22.5v22.5h-22.5zM990 166h22.5v22.5h-22.5zM990 188h22.5v22.5h-22.5zM990 210h22.5v22.5h-22.5zM990 232h22.5v22.5h-22.5zM990 254h22.5v22.5h-22.5zM990 276h22.5v22.5h-22.5zM990 298h22.5v22.5h-22.5z"/>
+    <path class="f-violet" d="M660 -76h22.5v22.5h-22.5zM660 -54h22.5v22.5h-22.5zM660 -32h22.5v22.5h-22.5zM660 -10h22.5v22.5h-22.5zM660 12h22.5v22.5h-22.5zM660 34h22.5v22.5h-22.5zM660 56h22.5v22.5h-22.5zM660 78h22.5v22.5h-22.5zM660 100h22.5v22.5h-22.5zM682 -76h22.5v22.5h-22.5zM682 -54h22.5v22.5h-22.5zM682 -32h22.5v22.5h-22.5zM682 -10h22.5v22.5h-22.5zM682 12h22.5v22.5h-22.5zM682 34h22.5v22.5h-22.5zM682 56h22.5v22.5h-22.5zM682 78h22.5v22.5h-22.5zM682 100h22.5v22.5h-22.5zM704 -32h22.5v22.5h-22.5zM704 -10h22.5v22.5h-22.5zM704 12h22.5v22.5h-22.5zM704 34h22.5v22.5h-22.5zM704 56h22.5v22.5h-22.5zM704 78h22.5v22.5h-22.5zM748 78h22.5v22.5h-22.5zM748 100h22.5v22.5h-22.5zM770 78h22.5v22.5h-22.5zM770 100h22.5v22.5h-22.5zM792 78h22.5v22.5h-22.5zM792 100h22.5v22.5h-22.5zM814 78h22.5v22.5h-22.5zM814 100h22.5v22.5h-22.5zM836 78h22.5v22.5h-22.5zM836 100h22.5v22.5h-22.5zM858 56h22.5v22.5h-22.5zM858 78h22.5v22.5h-22.5zM858 100h22.5v22.5h-22.5zM858 122h22.5v22.5h-22.5zM880 34h22.5v22.5h-22.5zM880 56h22.5v22.5h-22.5zM880 78h22.5v22.5h-22.5zM880 100h22.5v22.5h-22.5zM880 122h22.5v22.5h-22.5zM880 144h22.5v22.5h-22.5zM902 -10h22.5v22.5h-22.5zM902 12h22.5v22.5h-22.5zM902 34h22.5v22.5h-22.5zM902 56h22.5v22.5h-22.5zM902 78h22.5v22.5h-22.5zM902 100h22.5v22.5h-22.5zM902 122h22.5v22.5h-22.5zM924 -76h22.5v22.5h-22.5zM924 -54h22.5v22.5h-22.5zM924 -32h22.5v22.5h-22.5zM924 -10h22.5v22.5h-22.5zM924 12h22.5v22.5h-22.5zM924 34h22.5v22.5h-22.5zM924 56h22.5v22.5h-22.5zM924 78h22.5v22.5h-22.5zM924 100h22.5v22.5h-22.5zM924 122h22.5v22.5h-22.5zM946 -76h22.5v22.5h-22.5zM946 -54h22.5v22.5h-22.5zM946 -32h22.5v22.5h-22.5zM946 -10h22.5v22.5h-22.5zM946 12h22.5v22.5h-22.5zM946 34h22.5v22.5h-22.5zM946 56h22.5v22.5h-22.5zM946 78h22.5v22.5h-22.5zM946 100h22.5v22.5h-22.5zM946 122h22.5v22.5h-22.5zM968 -76h22.5v22.5h-22.5zM968 -54h22.5v22.5h-22.5zM968 -32h22.5v22.5h-22.5zM968 -10h22.5v22.5h-22.5zM968 12h22.5v22.5h-22.5zM968 34h22.5v22.5h-22.5zM968 56h22.5v22.5h-22.5zM968 78h22.5v22.5h-22.5zM968 100h22.5v22.5h-22.5z"/>
+    <path class="f-pink" d="M748 122h22.5v22.5h-22.5zM770 122h22.5v22.5h-22.5zM792 122h22.5v22.5h-22.5zM792 144h22.5v22.5h-22.5zM814 122h22.5v22.5h-22.5zM814 144h22.5v22.5h-22.5zM836 122h22.5v22.5h-22.5zM836 144h22.5v22.5h-22.5zM858 144h22.5v22.5h-22.5z"/>
+    </g>
+    <path class="s-ink" stroke-width="5" d="M704 62 C716 100 762 92 768 132 C772 160 740 166 742 190 M846 36 C822 66 850 92 834 122 C822 146 846 168 880 160 C906 154 918 172 936 202 M958 106 C926 104 916 82 890 88 M640 150 C668 140 684 152 700 146"/>
+    </g>
+    <path class="s-ink" stroke-width="5" d="M640 176 C622 128 652 74 704 62 C738 22 806 16 846 36 C902 28 950 62 958 106 C988 142 974 190 936 202 C920 226 880 232 852 220 C822 238 770 236 748 214 C700 226 652 212 640 176 Z"/>
+    
+    <!-- Acting: an open hand beside the cortex -->
+    <g transform="translate(-345 0)">
+    <rect class="f-yellow" x="1312" y="230" width="46" height="44" rx="14"/>
+    <rect class="f-yellow" x="1321" y="256" width="28" height="50" rx="4"/>
+    <path class="s-yellow" stroke-width="11" d="M1318 242 L1307 205 M1329.5 238 L1326 191 M1341 238 L1345 191 M1352 242 L1363 205"/>
+    <path class="s-yellow" stroke-width="12" d="M1350 264 Q1368 258 1380 238"/>
+    <circle class="f-red" cx="1335" cy="253" r="11"/>
+    <circle class="f-violet" cx="1335" cy="253" r="5"/>
+    </g>
+    
+    <!-- Alignment: half human curve, half machine grid, joined line by line -->
+    <g transform="translate(-925 12)">
+    <path class="f-pink" d="M1146 34 A104 104 0 0 0 1146 242 Z"/>
+    <path class="f-red" d="M1146 62 A76 76 0 0 0 1146 214 Z"/>
+    <path class="f-yellow" d="M1146 90 A48 48 0 0 0 1146 186 Z"/>
+    <path class="f-violet" d="M1146 116 A22 22 0 0 0 1146 160 Z"/>
+    <path class="f-blue" d="M1164 34h26v26h-26zM1190 60h26v26h-26zM1190 86h26v26h-26zM1242 112h26v26h-26zM1216 138h26v26h-26zM1164 164h26v26h-26zM1190 190h26v26h-26zM1242 190h26v26h-26zM1216 216h26v26h-26z"/>
+    <path class="f-teal" d="M1190 34h26v26h-26zM1216 60h26v26h-26zM1242 86h26v26h-26zM1164 112h26v26h-26zM1190 164h26v26h-26zM1216 190h26v26h-26zM1190 216h26v26h-26z"/>
+    <path class="f-yellow" d="M1216 34h26v26h-26zM1164 86h26v26h-26zM1190 112h26v26h-26zM1242 138h26v26h-26zM1164 190h26v26h-26z"/>
+    <path class="f-violet" d="M1164 60h26v26h-26zM1216 86h26v26h-26zM1190 138h26v26h-26zM1242 164h26v26h-26zM1164 216h26v26h-26z"/>
+    <path class="f-pink" d="M1242 60h26v26h-26zM1164 138h26v26h-26zM1216 164h26v26h-26z"/>
+    <path class="f-red" d="M1216 112h26v26h-26z"/>
+    <path class="s-ink" stroke-width="2.5" d="M1124 66H1188M1116 90H1196M1108 114H1204M1100 138H1212M1108 162H1204M1116 186H1196M1124 210H1188"/>
+    </g>
+    
+    <!-- Number sense: one to five -->
+    <circle class="f-ink" cx="1322" cy="140" r="17"/>
+    <circle class="f-ink" cx="1367" cy="99" r="13"/>
+    <circle class="f-ink" cx="1384" cy="125" r="9"/>
+    <circle class="f-ink" cx="1432" cy="68" r="8"/>
+    <circle class="f-ink" cx="1418" cy="98" r="12"/>
+    <circle class="f-ink" cx="1446" cy="100" r="9"/>
+    <circle class="f-ink" cx="1477" cy="54" r="9"/>
+    <circle class="f-ink" cx="1504" cy="60" r="7"/>
+    <circle class="f-ink" cx="1480" cy="86" r="11"/>
+    <circle class="f-ink" cx="1505" cy="90" r="8"/>
+    <circle class="f-ink" cx="1550" cy="58" r="10"/>
+    <circle class="f-ink" cx="1532" cy="38" r="7"/>
+    <circle class="f-ink" cx="1567" cy="40" r="9"/>
+    <circle class="f-ink" cx="1534" cy="78" r="8"/>
+    <circle class="f-ink" cx="1569" cy="75" r="6"/>
+    
+    <!-- Things to act on: a mug and a hammer -->
+    <path class="s-teal" stroke-width="10" d="M1354 222 Q1384 220 1382 240 Q1380 260 1352 258"/>
+    <rect class="f-teal" x="1304" y="206" width="54" height="72" rx="9"/>
+    <rect class="f-yellow" x="1304" y="226" width="54" height="13" rx="0"/>
+    <rect class="f-pink" x="1304" y="245" width="54" height="8" rx="0"/>
+    <g transform="translate(1482 224) rotate(-48)">
+    <rect class="f-yellow" x="-66" y="-7" width="130" height="14" rx="7"/>
+    <rect class="f-blue" x="-66" y="-7" width="44" height="14" rx="7"/>
+    <rect class="f-red" x="54" y="-32" width="28" height="60" rx="4"/>
+    <rect class="f-violet" x="51" y="-36" width="34" height="15" rx="4"/>
+    </g>
+    
+    <!-- Taut lines and arcs that bind the picture -->
+    <path class="s-ink" stroke-width="2" d="M372 292 L700 8"/>
+    <path class="s-red" stroke-width="5" d="M1000 26 q16 -22 32 0 t32 0"/>
+    <path class="s-teal" stroke-width="7" d="M396 40 A120 120 0 0 1 600 28"/>
+    <path class="s-yellow" stroke-width="6" d="M620 262 q18 -24 36 0 t36 0 t36 0 t36 0"/>
+    <path class="s-ink" stroke-width="2" d="M1030 200 L1330 18"/>
+  </svg>
+</div>
